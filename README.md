@@ -34,10 +34,6 @@ A console-based Java application developed as Task 1 of my CodeAlpha Java Progra
 
    java StudentGradeTracker
 
-## Internship
-
-CodeAlpha Java Programming Internship
-
 ## Author
 
 Anuj
